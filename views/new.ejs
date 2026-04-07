@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>New Chat</title>
+</head>
+<body style="padding-left: 20px;"> 
+
+<h3>Write New Chat</h3>
+
+<form action="/chat" method="post">
+    <input type="text" placeholder="Who are you?" name="from">
+    <br><br>
+
+    <textarea name="message" placeholder="write a message here"></textarea>
+    <br><br>
+
+    <input type="text" placeholder="receiver name" name="to">
+    <br><br>
+
+    <button>Chat</button>
+</form>
+
+</body>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.new-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 15px;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.chat-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.chat-card {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.chat-header {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.from {
+    color: #38bdf8;
+}
+
+.to {
+    color: #facc15;
+}
+
+.message {
+    background: #334155;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.time {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.actions a {
+    text-decoration: none;
+    color: #22c55e;
+}
+
+.actions button {
+    background: #ef4444;
+    border: none;
+    padding: 5px 10px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+</style>
+
+</html>
